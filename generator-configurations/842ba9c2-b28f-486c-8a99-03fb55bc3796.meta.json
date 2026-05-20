@@ -1,0 +1,12 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/554f3759-7088-426f-a469-c76dd2d1bfeb/generator-configuration",
+  "projectIri": "842ba9c2-b28f-486c-8a99-03fb55bc3796",
+  "types": [
+    "http://dataspecer.com/resources/v1/generator-configuration"
+  ],
+  "userMetadata": {},
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

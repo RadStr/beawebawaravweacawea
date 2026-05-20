@@ -1,0 +1,17 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/554f3759-7088-426f-a469-c76dd2d1bfeb/4fb99804-7bb8-44a6-bbfc-961c7cea1a98",
+  "projectIri": "f04c4449-a377-4dc4-b3fd-24f4d6a3cd5e",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://www.w3.org/2002/07/owl",
+    "label": {
+      "en": "owl"
+    }
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}
